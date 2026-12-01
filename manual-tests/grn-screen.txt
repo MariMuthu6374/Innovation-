@@ -1,0 +1,7 @@
+# Manual Test Cases - GRN Screen (Sample Template)
+# Replace or expand these lines with your developers' real manual .txt test cases for this screen.
+
+TC-GRN-01: Verify user can open GRN Screen and view existing Goods Receipt entries.
+TC-GRN-02: Verify selecting a Vendor loads eligible Goods Purchase Orders.
+TC-GRN-03: Verify mandatory fields show validation errors when submitting empty GRN form.
+TC-GRN-04: Verify saving a valid GRN creates a record and displays it in the GRN list.

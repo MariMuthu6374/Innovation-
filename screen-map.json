@@ -1,0 +1,16 @@
+{
+  "Development Task": {
+    "screenName": "Development Task",
+    "manualTxt": "manual-tests/development-task.txt",
+    "specFile": "tests/smoke/AI-testcases.spec.ts",
+    "planFile": "tests/smoke/AI-testcases.plan.md",
+    "erpRoute": "#/Development/Task"
+  },
+  "GRN Screen": {
+    "screenName": "GRN Screen",
+    "manualTxt": "manual-tests/grn-screen.txt",
+    "specFile": "tests/regression/grn-screen.spec.ts",
+    "planFile": "tests/regression/grn-screen.plan.md",
+    "erpRoute": "#/Inventory/GRN"
+  }
+}

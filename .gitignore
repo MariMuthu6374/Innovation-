@@ -1,0 +1,28 @@
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Auto-generated runtime states — do NOT commit
+state.json
+generalSettings.json
+approvalSettings.json
+
+# Environment secrets
+.env
+
+# Output artifacts
+/reports/
+/screenshots/
+/videos/
+
+/test-data/*
+!/test-data/.gitkeep
+/src/reports/*
+/allure-report
+/allure-results
+/agent-runs/*
+!/agent-runs/.gitkeep
